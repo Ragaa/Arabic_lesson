@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>رحلة في السوق العربي</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>مشروع مادة التقنيات لعام 2025/2026</h1>
+    <h1>🛒 رحلة في السوق العربي</h1>
+    <p>تعلّم العربية من خلال اللعب والتفاعل</p>
+  </header>
+
+ <main class="container">
+     <div class="lesson-panel">
+
+
+    <!-- Listening Section -->
+    <section id="listening-quiz">
+      <h2>🎧 الاستماع</h2>
+      <p>استمع ثم اختر الإجابة الصحيحة</p>
+        <div class="listen-question active" data-correct="b">
+   <p><strong>السؤال 1:</strong> ماذا اشترى أحمد؟</p>
+      <audio controls>
+        <source src="audio/q.mp3" type="audio/mpeg">
+             </audio>
+
+    <div class="choices">
+  <button data-choice="b">🍎 التفاح</button>
+  <button data-choice="a">🍊 البرتقال</button>
+  <button data-choice="c">🥖 الخبز</button>
+</div>
+
+       <p class="listen-feedback"></p>
+  </div>
+
+<div class="listen-question" data-correct="a">
+    <p><strong>السؤال 2:</strong> أين ذهب أحمد؟</p>
+
+    <audio controls>
+      <source src="audio/q2.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="choices">
+      <button data-choice="a">🛒 السوق</button>
+      <button data-choice="b">🏫 المدرسة</button>
+      <button data-choice="c">🏠 المستشفى</button>
+    </div>
+
+    <p class="listen-feedback"></p>
+  </div>
+
+  <!-- Question 3 -->
+  <div class="listen-question" data-correct="c">
+    <p><strong>السؤال 3:</strong> متى عاد أحمد إلى البيت؟</p>
+
+    <audio controls>
+      <source src="audio/q3.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="choices">
+      <button data-choice="a">صباحًا</button>
+      <button data-choice="b">ظهرًا</button>
+      <button data-choice="c">مساءً</button>
+    </div>
+
+
+
+
+      <p class="listen-feedback"></p>
+</div>
+
+
+
+    </section>
+    <section id="speaking">
+  <h2>🗣️ التحدث</h2>
+  <p>قل الجملة التالية بصوتك:</p>
+
+  <div class="speech-box">
+    <strong>أريدُ التفاحَ من فضلك</strong>
+  </div>
+
+  <button id="recordBtn">🎤 تسجيل</button>
+  <button id="stopBtn" disabled>⏹️ إيقاف</button>
+
+  <audio id="playback" controls></audio>
+</section>
+<section id="reading">
+  <h2>📖 القراءة</h2>
+
+  <div class="reading-text">
+    دخلَ أحمدُ السوقَ.<br>
+    اشترى التفاحَ والخبزَ.<br>
+    ثم عادَ إلى البيتِ.
+  </div>
+
+  <p><strong>سؤال:</strong> ماذا اشترى أحمد؟</p>
+
+  <div class="choices reading-choices">
+    <button data-read="correct">🍎 التفاح</button>
+    <button data-read="wrong">🐟 السمك</button>
+    <button data-read="wrong">🥛 اللبن</button>
+  </div>
+
+  <p id="readingFeedback"></p>
+</section>
+
+<section id="writing">
+  <h2>✍️ الكتابة</h2>
+
+  <p>اكتب جملة: ماذا تريد أن تشتري من السوق؟</p>
+
+  <div class="word-bank">
+    <button>أريد</button>
+    <button>أن</button>
+    <button>أشتري</button>
+    <button>التفاح</button>
+    <button>الخبز</button>
+    <button>من</button>
+    <button>السوق</button>
+  </div>
+
+  <textarea id="sentenceBox" placeholder="الجملة هنا..." rows="2"></textarea>
+
+  <br>
+  <button id="checkSentence">تحقق</button>
+
+  <p id="writingFeedback"></p>
+</section>
+<section id="progress">
+  <h2>🏁 تقدمك في الدرس</h2>
+
+  <ul class="progress-list">
+    <li id="p-listening">🎧 الاستماع ❌</li>
+    <li id="p-speaking">🗣️ التحدث ❌</li>
+    <li id="p-reading">📖 القراءة ❌</li>
+    <li id="p-writing">✍️ الكتابة ❌</li>
+  </ul>
+
+  <p id="finalMessage"></p>
+</section>
+
+     </div>
+
+
+      <div class="story-panel">
+
+    <h2>📚 القصة</h2>
+
+    <audio controls>
+      <source src="audio/raudio.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="story-item">
+      <p>ذهب أحمد إلى السوق العربي في الصباح. السوق كبير وجميل جداً. في السوق محلات كثيرة وناس كثيرون.</p>
+     <video class="story-video" autoplay loop muted playsinline>
+  <source src="videos/v3.mp4" type="video/mp4">
+</video>
+    </div>
+
+    <div class="story-item">
+      <p>هناك فاكهة طازجة وخضروات ملونة.</p>
+      <video class="story-video" autoplay loop muted playsinline>
+  <source src="videos/v2.mp4" type="video/mp4">
+    </div>
+
+    <div class="story-item">
+      <p>اشترى أحمد التفاح من السوق. كما اشترى بعض الموز والبرتقال. شم أحمد رائحة التوابل والخبز الشهي</p>
+       <video class="story-video" autoplay loop muted playsinline>
+  <source src="videos/v1.mp4" type="video/mp4">
+    </div>
+
+    <div class="story-item">
+      <p>شعر أحمد بالسعادة في هذه الرحلة الجميلة. عاد أحمد إلى البيت مساءاً وهو يحمل حقيبة مليئة بالطعام.</p>
+      <video class="story-video" autoplay loop muted playsinline>
+  <source src="videos/v4.mp4" type="video/mp4">
+    </div>
+
+  </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
